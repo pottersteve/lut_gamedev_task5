@@ -1,0 +1,6 @@
+Label
+DirectionalLight3D
+MeshInstance3D
+Platform
+CollisionShape3D
+CharacterBody3D

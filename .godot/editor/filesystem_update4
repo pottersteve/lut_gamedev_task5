@@ -1,0 +1,9 @@
+res://Scenes/player.tscn
+res://Scripts/player.gd
+res://Scenes/main.tscn
+res://Scenes/platform_start.tscn
+res://Scenes/platform_medium.tscn
+res://Scenes/platform_short.tscn
+res://Scenes/platform_long.tscn
+res://Assets/Materials/new_standard_material_3d.tres
+res://Scripts/main.gd
